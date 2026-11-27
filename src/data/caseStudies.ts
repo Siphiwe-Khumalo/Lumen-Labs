@@ -1,6 +1,8 @@
 import type { CaseField, CaseStudy } from '../types/content'
 import arcLogo from '../assets/clients/arc.png'
 import foskorLogo from '../assets/clients/foskor.png'
+import healthLogo from '../assets/clients/health.png'
+import engineerNetwork from '../assets/media/engineer-network.jpg'
 import arcCorridor from '../assets/projects/arc-corridor-controls.jpg'
 import arcExterior from '../assets/projects/arc-glasshouse-exterior.jpg'
 import arcInterior from '../assets/projects/arc-glasshouse-interior.jpg'
@@ -11,7 +13,7 @@ import spartcon from '../assets/projects/spartcon-reference.jpg'
 import serviceDesk from '../assets/media/it-support.jpg'
 
 /**
- * Foskor and ARC use the client's own background and real site photography.
+ * Foskor, ARC and Department of Health use the client's own project write-ups.
  * The rest are written as engineering case studies: problem, approach, technology, solution,
  * outcome. Outcomes describe what the build achieves, never invented figures —
  * no percentages, revenue, or user counts appear anywhere in this file.
@@ -126,6 +128,58 @@ export const caseStudies: CaseStudy[] = [
     logo: arcLogo,
     logoAlt: 'Agricultural Research Council (ARC-LNR) logo',
     imageNote: 'Site photographs',
+  },
+  {
+    id: 'health-middelburg',
+    title: 'Department of Health – Middelburg BMS Implementation',
+    category: 'Building management systems / automation / network infrastructure',
+    context: 'Department of Health · Middelburg, Mpumalanga',
+    fields: [
+      {
+        label: 'Project',
+        value:
+          'Spartcon undertook a Building Management System implementation for a Department of Health facility in Middelburg, supporting environmental monitoring and HVAC management within a pharmaceutical warehouse and office environment.',
+        wide: true,
+      },
+      {
+        label: 'Architecture',
+        value:
+          'A Tridium Niagara 4-based BMS architecture, supported by JACE controllers and network infrastructure to facilitate system communication, monitoring and remote accessibility.',
+      },
+      {
+        label: 'Scope',
+        value:
+          'BMS configuration and integration, environmental monitoring, HVAC-related system management, network infrastructure setup, connectivity configuration, troubleshooting and commissioning.',
+      },
+      {
+        label: 'Outcome',
+        value:
+          'The project was successfully completed, tested and handed over, providing the facility with an operational building management solution.',
+        highlight: true,
+        wide: true,
+      },
+    ],
+    technology: [
+      'Tridium Niagara 4',
+      'JACE controllers',
+      'BMS',
+      'HVAC',
+      'Environmental monitoring',
+      'Network infrastructure',
+      'Commissioning',
+    ],
+    images: [
+      {
+        src: engineerNetwork,
+        alt: 'An engineer working on network cabling at an equipment rack',
+      },
+    ],
+    logo: healthLogo,
+    logoAlt: 'Department of Health, Republic of South Africa logo',
+    imageNote: 'Editorial reference',
+    imageSourceName: 'Pexels',
+    imageSourceUrl:
+      'https://www.pexels.com/photo/electronics-engineer-fixing-cables-on-server-442150/',
   },
   {
     id: 'safety-application',
