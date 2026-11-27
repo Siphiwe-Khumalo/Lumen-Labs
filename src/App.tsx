@@ -1,7 +1,6 @@
 import { Footer } from './components/layout/Footer'
 import { Header } from './components/layout/Header'
 import { CaseStudies } from './sections/CaseStudies'
-import { Clients } from './sections/Clients'
 import { Expertise } from './sections/Expertise'
 import { Hero } from './sections/Hero'
 import { Marquee } from './sections/Marquee'
@@ -19,7 +18,6 @@ export function App() {
       <main id="main-content">
         <Hero />
         <Marquee />
-        <Clients />
         <Expertise />
         <Solutions />
         <CaseStudies />

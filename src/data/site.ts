@@ -1,16 +1,6 @@
-import arcLogo from '../assets/clients/arc.png'
-import foskorLogo from '../assets/clients/foskor.png'
-import healthLogo from '../assets/clients/health.png'
-import type {
-  Client,
-  EngagementOption,
-  MetaItem,
-  NavItem,
-  Principle,
-} from '../types/content'
+import type { EngagementOption, MetaItem, NavItem, Principle } from '../types/content'
 
 export const navigation: NavItem[] = [
-  { label: 'Home', href: '#top' },
   { label: 'Expertise', href: '#expertise' },
   { label: 'Build', href: '#solutions' },
   { label: 'Work', href: '#work' },
@@ -88,10 +78,4 @@ export const engagementOptions: EngagementOption[] = [
     action: 'General',
     href: '#contact',
   },
-]
-
-export const clients: Client[] = [
-  { name: 'Foskor', note: 'Phosphate production', logo: foskorLogo },
-  { name: 'Agricultural Research Council', note: 'Agricultural research', logo: arcLogo },
-  { name: 'Department of Health', note: 'Middelburg', logo: healthLogo },
 ]

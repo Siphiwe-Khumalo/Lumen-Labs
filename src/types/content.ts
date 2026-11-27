@@ -34,37 +34,22 @@ export type Solution = {
   imageAlt?: string
 }
 
-export type CaseImage = {
-  src: string
-  alt: string
-}
-
-export type CaseField = {
-  label: string
-  value: string
-  /** Spans the full width of the field grid (e.g. a client profile). */
-  wide?: boolean
-  /** Accent treatment, used for the outcome. */
-  highlight?: boolean
-}
-
 export type CaseStudy = {
   id: string
   title: string
   category: string
   context: string
-  fields: CaseField[]
-  /** Heading for the tag list; defaults to "Technology". */
-  tagsLabel?: string
+  problem: string
+  approach: string
   technology: string[]
-  /** First image is shown by default; extra images appear as thumbnails. */
-  images: CaseImage[]
-  logo?: string
-  logoAlt?: string
-  imageNote?: string
-  /** Only set while an image is a credited editorial stand-in. */
-  imageSourceName?: string
-  imageSourceUrl?: string
+  solution: string
+  outcome: string
+  image: string
+  imageAlt: string
+  /** Set while the image is an editorial stand-in rather than real project work. */
+  imageNote: string
+  imageSourceName: string
+  imageSourceUrl: string
 }
 
 export type StackGroup = {
@@ -101,10 +86,4 @@ export type EngagementOption = {
   description: string
   action: string
   href: string
-}
-
-export type Client = {
-  name: string
-  note: string
-  logo: string
 }

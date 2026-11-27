@@ -20,15 +20,14 @@ These images set the tone of a technology studio. They are not presented as Lume
 
 These stand in for project captures that have not been supplied yet. They are labelled **Editorial reference** in the interface and each card links to its source, so a visitor cannot mistake them for screenshots of the named projects.
 
-| Local asset              | Project context                          | Source                                                                                                                                              |
-| ------------------------ | ---------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `ingcebo-reference.jpg`  | Ingcebo Enhle — business website         | [A Desk with a Laptop and Monitor Displaying Websites](https://www.pexels.com/photo/a-desk-with-a-laptop-and-monitor-displaying-websites-15555858/) |
-| `spartcon-reference.jpg` | Spartcon Technologies — digital presence | [Industrial Brutalist Architecture](https://www.pexels.com/photo/industrial-brutalist-architecture-19923926/)                                       |
+| Local asset                    | Project context                          | Source                                                                                                                                              |
+| ------------------------------ | ---------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `arc-glasshouse-reference.jpg` | ARC Glasshouse — industrial interface    | [Group of Men with Face Masks Using Computers](https://www.pexels.com/photo/group-of-men-with-face-masks-using-computers-10003920/)                 |
+| `ingcebo-reference.jpg`        | Ingcebo Enhle — business website         | [A Desk with a Laptop and Monitor Displaying Websites](https://www.pexels.com/photo/a-desk-with-a-laptop-and-monitor-displaying-websites-15555858/) |
+| `spartcon-reference.jpg`       | Spartcon Technologies — digital presence | [Industrial Brutalist Architecture](https://www.pexels.com/photo/industrial-brutalist-architecture-19923926/)                                       |
 
 ## Replacing imagery
 
 Swap the file in place and keep the filename, or update the import in `src/data/projects.ts` / `src/data/services.ts`. Remove the `imageNote` value on a project only once the image is genuinely from that project and approved for publication.
 
 Content was rephrased for compliance with licensing restrictions.
-
-Foskor and ARC Glasshouse use real site photographs supplied by the client (`src/assets/projects/foskor-*.jpg`, `arc-*.jpg`), and the hero uses a supplied site photograph (`hero-process-tower.jpg`). The Department of Health case study reuses `engineer-network.jpg` as an editorial stand-in until project photographs are supplied.
