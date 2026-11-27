@@ -1,5 +1,5 @@
 import { ArrowDown, Radio } from 'lucide-react'
-import serverRoom from '../assets/media/infrastructure-servers.jpg'
+import heroTower from '../assets/media/hero-process-tower.jpg'
 import { Container } from '../components/layout/Container'
 import { LinkButton } from '../components/ui/Button'
 import { heroMeta } from '../data/site'
@@ -61,12 +61,13 @@ export function Hero() {
           </div>
 
           <div className="hero-visual" data-reveal style={stagger(2)}>
-            <div className="media media-hoverable spotlight" {...glow}>
+            <div className="media media-hoverable spotlight hero-media" {...glow}>
               <img
-                src={serverRoom}
-                alt="Racked servers and patch cabling inside a working data centre"
-                width={1800}
-                height={1200}
+                className="hero-image"
+                src={heroTower}
+                alt="Black steel access tower with yellow handrails beside a tall process column on an industrial site at dusk"
+                width={960}
+                height={1280}
                 loading="eager"
                 decoding="async"
               />
